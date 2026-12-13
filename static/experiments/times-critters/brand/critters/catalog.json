@@ -698,5 +698,75 @@
 		"file": "worm",
 		"group": "bug",
 		"source": "assets/Worm/Color/worm_color.svg"
+	},
+	{
+		"emoji": "🦖",
+		"name": "t. rex",
+		"file": "t-rex",
+		"group": "reptile",
+		"source": "assets/T-rex/Color/t-rex_color.svg"
+	},
+	{
+		"emoji": "🐉",
+		"name": "dragon",
+		"file": "dragon",
+		"group": "reptile",
+		"source": "assets/Dragon/Color/dragon_color.svg"
+	},
+	{
+		"emoji": "🐏",
+		"name": "ram",
+		"file": "ram",
+		"group": "mammal",
+		"source": "assets/Ram/Color/ram_color.svg"
+	},
+	{
+		"emoji": "🐂",
+		"name": "ox",
+		"file": "ox",
+		"group": "mammal",
+		"source": "assets/Ox/Color/ox_color.svg"
+	},
+	{
+		"emoji": "🐓",
+		"name": "rooster",
+		"file": "rooster",
+		"group": "bird",
+		"source": "assets/Rooster/Color/rooster_color.svg"
+	},
+	{
+		"emoji": "🐩",
+		"name": "poodle",
+		"file": "poodle",
+		"group": "mammal",
+		"source": "assets/Poodle/Color/poodle_color.svg"
+	},
+	{
+		"emoji": "🐈‍⬛",
+		"name": "black cat",
+		"file": "black-cat",
+		"group": "mammal",
+		"source": "assets/Black cat/Color/black_cat_color.svg"
+	},
+	{
+		"emoji": "🦮",
+		"name": "guide dog",
+		"file": "guide-dog",
+		"group": "mammal",
+		"source": "assets/Guide dog/Color/guide_dog_color.svg"
+	},
+	{
+		"emoji": "🐕‍🦺",
+		"name": "service dog",
+		"file": "service-dog",
+		"group": "mammal",
+		"source": "assets/Service dog/Color/service_dog_color.svg"
+	},
+	{
+		"emoji": "🦠",
+		"name": "microbe",
+		"file": "microbe",
+		"group": "microorganism",
+		"source": "assets/Microbe/Color/microbe_color.svg"
 	}
 ]
