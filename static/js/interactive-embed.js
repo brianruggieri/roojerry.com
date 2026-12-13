@@ -55,6 +55,7 @@
 
     activeOrigin = trigger.closest("[data-ie-origin]") || trigger;
     src = trigger.dataset.src;
+    overlay.dataset.ieTheme = activeOrigin.dataset.ieTheme || "";
 
     var rect = getPreviewRect();
 
@@ -106,6 +107,7 @@
     var onEnd = function () {
       frame.removeEventListener("transitionend", onEnd);
       overlay.close();
+      delete overlay.dataset.ieTheme;
       // Unload iframe to free resources
       frame.src = "about:blank";
       unlockScroll();

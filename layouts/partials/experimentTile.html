@@ -1,6 +1,11 @@
 {{- $kind := .kind -}}
 {{- $p := .page -}}
 {{- $poster := $p.Params.poster | default $p.Params.image -}}
+{{- $src := $p.Params.src -}}
+{{- if eq $p.Params.theme "critters" -}}
+{{- $poster = partial "asset.html" (strings.TrimPrefix "/" $poster) -}}
+{{- $src = partial "asset.html" (printf "%sindex.html" (strings.TrimPrefix "/" $src)) -}}
+{{- end -}}
 {{- $title := $p.Title -}}
 {{- $blurb := $p.Params.blurb | default $p.Params.subtitle | default $p.Description -}}
 
@@ -17,13 +22,13 @@
 </a>
 
 {{- else if eq $kind "play" -}}
-<div class="exp-tile exp-tile--play ie-preview" data-src="{{ $p.Params.src }}" data-ie-origin
+<div class="exp-tile exp-tile--play ie-preview" data-src="{{ $src }}" data-ie-origin{{ with $p.Params.theme }} data-ie-theme="{{ . }}"{{ end }}
      role="button" tabindex="0" aria-label="Open {{ $title }} fullscreen">
 	<span class="exp-tile__media">
 		<img class="exp-tile__poster" src="{{ $poster }}" alt="{{ $title }} preview"
 		     width="640" height="400" loading="lazy">
-		<span class="exp-tile__badge exp-tile__badge--play">play</span>
-		<span class="exp-tile__play" aria-hidden="true">{{ partial "icon.html" (dict "icon" "fas fa-play") }}</span>
+		{{ if ne $p.Params.theme "critters" }}<span class="exp-tile__badge exp-tile__badge--play">play</span>{{ end }}
+		<span class="exp-tile__play" aria-hidden="true">{{ if eq $p.Params.theme "critters" }}Let’s play{{ end }}{{ partial "icon.html" (dict "icon" "fas fa-play") }}</span>
 	</span>
 	<span class="exp-tile__cap"><b>{{ $title }}</b><span>{{ $blurb }}</span></span>
 </div>
