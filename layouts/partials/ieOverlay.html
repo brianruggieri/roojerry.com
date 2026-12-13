@@ -2,8 +2,12 @@
 	<div class="ie-overlay__backdrop"></div>
 	<iframe class="ie-overlay__frame" src="about:blank" title="Interactive experiment"
 	        allow="accelerometer; gyroscope; fullscreen" sandbox="allow-scripts allow-same-origin"></iframe>
-	{{/* autofocus: showModal() would otherwise focus the iframe, swallowing Escape */}}
-	<button class="ie-overlay__close" type="button" aria-label="Close interactive" autofocus>
-		{{ partial "icon.html" (dict "icon" "fas fa-times") }}
-	</button>
+	{{/* The close button lives in its own bar above the frame, never on top of it, so it can't
+	     cover a control that an experiment puts in its own corner. */}}
+	<div class="ie-overlay__bar">
+		{{/* autofocus: showModal() would otherwise focus the iframe, swallowing Escape */}}
+		<button class="ie-overlay__close" type="button" aria-label="Close interactive" autofocus>
+			{{ partial "icon.html" (dict "icon" "fas fa-times") }}
+		</button>
+	</div>
 </dialog>

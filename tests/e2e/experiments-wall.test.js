@@ -35,6 +35,33 @@ await runTest('Escape closes the overlay and unloads the iframe', async () => {
 	if (src !== 'about:blank') throw new Error(`frame not unloaded: ${src}`);
 });
 
+await runTest('phone: close button sits in its bar, never over the experiment', async () => {
+	// Experiments put their own controls in the corners, so the site's close button
+	// must stay outside the frame at every size.
+	await page.setViewport({ width: 390, height: 664, isMobile: true, hasTouch: true });
+	try {
+		await page.goto(BASE_URL, { waitUntil: 'networkidle0' });
+		await page.$eval('.exp-tile--play', el => el.scrollIntoView());
+		await page.tap('.exp-tile--play');
+		await page.waitForSelector('#ie-overlay.is-expanded', { timeout: 3000 });
+		await new Promise(r => setTimeout(r, 900)); // let the grow animation finish
+		const g = await page.evaluate(() => {
+			const box = s => document.querySelector(s).getBoundingClientRect().toJSON();
+			return { close: box('.ie-overlay__close'), frame: box('.ie-overlay__frame'), vw: innerWidth, vh: innerHeight };
+		});
+		const { close: c, frame: f } = g;
+		if (c.right > f.left && c.left < f.right && c.bottom > f.top && c.top < f.bottom)
+			throw new Error(`close ${JSON.stringify(c)} overlaps frame ${JSON.stringify(f)}`);
+		if (c.width < 44 || c.height < 44) throw new Error(`close button under 44px: ${c.width}x${c.height}`);
+		if (Math.round(f.width) !== g.vw || Math.round(f.bottom) !== g.vh)
+			throw new Error(`frame does not fill below the bar: ${JSON.stringify(f)} in ${g.vw}x${g.vh}`);
+		await page.click('.ie-overlay__close');
+		await page.waitForFunction(() => !document.getElementById('ie-overlay').open, { timeout: 3000 });
+	} finally {
+		await page.setViewport({ width: 800, height: 600 });
+	}
+});
+
 await runTest('live tile has no iframe until interaction', async () => {
 	await page.goto(BASE_URL, { waitUntil: 'networkidle0' });
 	const count = await page.$$eval('.exp-tile--live iframe', els => els.length);
