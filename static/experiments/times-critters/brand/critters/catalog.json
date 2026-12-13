@@ -768,5 +768,103 @@
 		"file": "microbe",
 		"group": "microorganism",
 		"source": "assets/Microbe/Color/microbe_color.svg"
+	},
+	{
+		"emoji": "🐤",
+		"name": "baby chick",
+		"file": "baby-chick",
+		"group": "bird",
+		"source": "assets/Baby chick/Color/baby_chick_color.svg"
+	},
+	{
+		"emoji": "🐣",
+		"name": "hatching chick",
+		"file": "hatching-chick",
+		"group": "bird",
+		"source": "assets/Hatching chick/Color/hatching_chick_color.svg"
+	},
+	{
+		"emoji": "🐥",
+		"name": "front-facing chick",
+		"file": "front-facing-baby-chick",
+		"group": "bird",
+		"source": "assets/Front-facing baby chick/Color/front-facing_baby_chick_color.svg"
+	},
+	{
+		"emoji": "🐚",
+		"name": "spiral shell",
+		"file": "spiral-shell",
+		"group": "marine",
+		"source": "assets/Spiral shell/Color/spiral_shell_color.svg"
+	},
+	{
+		"emoji": "🍄",
+		"name": "mushroom",
+		"file": "mushroom",
+		"group": "fungus",
+		"source": "assets/Mushroom/Color/mushroom_color.svg"
+	},
+	{
+		"emoji": "🍄‍🟫",
+		"name": "brown mushroom",
+		"file": "brown-mushroom",
+		"group": "fungus",
+		"source": "assets/Brown mushroom/Color/brown_mushroom_color.svg"
+	},
+	{
+		"emoji": "🧸",
+		"name": "teddy bear",
+		"file": "teddy-bear",
+		"group": "toy",
+		"source": "assets/Teddy bear/Color/teddy_bear_color.svg"
+	},
+	{
+		"emoji": "👻",
+		"name": "ghost",
+		"file": "ghost",
+		"group": "fantasy",
+		"source": "assets/Ghost/Color/ghost_color.svg"
+	},
+	{
+		"emoji": "👽",
+		"name": "alien",
+		"file": "alien",
+		"group": "fantasy",
+		"source": "assets/Alien/Color/alien_color.svg"
+	},
+	{
+		"emoji": "👾",
+		"name": "alien monster",
+		"file": "alien-monster",
+		"group": "fantasy",
+		"source": "assets/Alien monster/Color/alien_monster_color.svg"
+	},
+	{
+		"emoji": "🤖",
+		"name": "robot",
+		"file": "robot",
+		"group": "toy",
+		"source": "assets/Robot/Color/robot_color.svg"
+	},
+	{
+		"emoji": "☃️",
+		"name": "snowman",
+		"file": "snowman",
+		"group": "fantasy",
+		"source": "assets/Snowman/Color/snowman_color.svg"
+	},
+	{
+		"emoji": "⛄",
+		"name": "snow buddy",
+		"file": "snowman-without-snow",
+		"group": "fantasy",
+		"source": "assets/Snowman without snow/Color/snowman_without_snow_color.svg"
+	},
+	{
+		"emoji": "🎃",
+		"name": "jack-o’-lantern",
+		"file": "jack-o-lantern",
+		"group": "fantasy",
+		"source": "assets/Jack-o-lantern/Color/jack-o-lantern_color.svg"
 	}
 ]
