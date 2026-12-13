@@ -1,0 +1,702 @@
+[
+	{
+		"emoji": "🐶",
+		"name": "dog",
+		"file": "dog",
+		"group": "mammal",
+		"source": "assets/Dog face/Color/dog_face_color.svg"
+	},
+	{
+		"emoji": "🐱",
+		"name": "cat",
+		"file": "cat",
+		"group": "mammal",
+		"source": "assets/Cat face/Color/cat_face_color.svg"
+	},
+	{
+		"emoji": "🐭",
+		"name": "mouse",
+		"file": "mouse",
+		"group": "mammal",
+		"source": "assets/Mouse face/Color/mouse_face_color.svg"
+	},
+	{
+		"emoji": "🐹",
+		"name": "hamster",
+		"file": "hamster",
+		"group": "mammal",
+		"source": "assets/Hamster/Color/hamster_color.svg"
+	},
+	{
+		"emoji": "🐰",
+		"name": "rabbit",
+		"file": "rabbit",
+		"group": "mammal",
+		"source": "assets/Rabbit face/Color/rabbit_face_color.svg"
+	},
+	{
+		"emoji": "🦊",
+		"name": "fox",
+		"file": "fox",
+		"group": "mammal",
+		"source": "assets/Fox/Color/fox_color.svg"
+	},
+	{
+		"emoji": "🐻",
+		"name": "bear",
+		"file": "bear",
+		"group": "mammal",
+		"source": "assets/Bear/Color/bear_color.svg"
+	},
+	{
+		"emoji": "🐼",
+		"name": "panda",
+		"file": "panda",
+		"group": "mammal",
+		"source": "assets/Panda/Color/panda_color.svg"
+	},
+	{
+		"emoji": "🐨",
+		"name": "koala",
+		"file": "koala",
+		"group": "mammal",
+		"source": "assets/Koala/Color/koala_color.svg"
+	},
+	{
+		"emoji": "🐯",
+		"name": "tiger",
+		"file": "tiger",
+		"group": "mammal",
+		"source": "assets/Tiger face/Color/tiger_face_color.svg"
+	},
+	{
+		"emoji": "🦁",
+		"name": "lion",
+		"file": "lion",
+		"group": "mammal",
+		"source": "assets/Lion/Color/lion_color.svg"
+	},
+	{
+		"emoji": "🐮",
+		"name": "cow",
+		"file": "cow",
+		"group": "mammal",
+		"source": "assets/Cow face/Color/cow_face_color.svg"
+	},
+	{
+		"emoji": "🐷",
+		"name": "pig",
+		"file": "pig",
+		"group": "mammal",
+		"source": "assets/Pig face/Color/pig_face_color.svg"
+	},
+	{
+		"emoji": "🐸",
+		"name": "frog",
+		"file": "frog",
+		"group": "amphibian",
+		"source": "assets/Frog/Color/frog_color.svg"
+	},
+	{
+		"emoji": "🐵",
+		"name": "monkey",
+		"file": "monkey",
+		"group": "mammal",
+		"source": "assets/Monkey face/Color/monkey_face_color.svg"
+	},
+	{
+		"emoji": "🐔",
+		"name": "chicken",
+		"file": "chicken",
+		"group": "bird",
+		"source": "assets/Chicken/Color/chicken_color.svg"
+	},
+	{
+		"emoji": "🐧",
+		"name": "penguin",
+		"file": "penguin",
+		"group": "bird",
+		"source": "assets/Penguin/Color/penguin_color.svg"
+	},
+	{
+		"emoji": "🦄",
+		"name": "unicorn",
+		"file": "unicorn",
+		"group": "mammal",
+		"source": "assets/Unicorn/Color/unicorn_color.svg"
+	},
+	{
+		"emoji": "🐙",
+		"name": "octopus",
+		"file": "octopus",
+		"group": "marine",
+		"source": "assets/Octopus/Color/octopus_color.svg"
+	},
+	{
+		"emoji": "🦉",
+		"name": "owl",
+		"file": "owl",
+		"group": "bird",
+		"source": "assets/Owl/Color/owl_color.svg"
+	},
+	{
+		"emoji": "🦍",
+		"name": "gorilla",
+		"file": "gorilla",
+		"group": "mammal",
+		"source": "assets/Gorilla/Color/gorilla_color.svg"
+	},
+	{
+		"emoji": "🦧",
+		"name": "orangutan",
+		"file": "orangutan",
+		"group": "mammal",
+		"source": "assets/Orangutan/Color/orangutan_color.svg"
+	},
+	{
+		"emoji": "🐺",
+		"name": "wolf",
+		"file": "wolf",
+		"group": "mammal",
+		"source": "assets/Wolf/Color/wolf_color.svg"
+	},
+	{
+		"emoji": "🦝",
+		"name": "raccoon",
+		"file": "raccoon",
+		"group": "mammal",
+		"source": "assets/Raccoon/Color/raccoon_color.svg"
+	},
+	{
+		"emoji": "🐆",
+		"name": "leopard",
+		"file": "leopard",
+		"group": "mammal",
+		"source": "assets/Leopard/Color/leopard_color.svg"
+	},
+	{
+		"emoji": "🫎",
+		"name": "moose",
+		"file": "moose",
+		"group": "mammal",
+		"source": "assets/Moose/Color/moose_color.svg"
+	},
+	{
+		"emoji": "🫏",
+		"name": "donkey",
+		"file": "donkey",
+		"group": "mammal",
+		"source": "assets/Donkey/Color/donkey_color.svg"
+	},
+	{
+		"emoji": "🐎",
+		"name": "horse",
+		"file": "horse",
+		"group": "mammal",
+		"source": "assets/Horse/Color/horse_color.svg"
+	},
+	{
+		"emoji": "🦓",
+		"name": "zebra",
+		"file": "zebra",
+		"group": "mammal",
+		"source": "assets/Zebra/Color/zebra_color.svg"
+	},
+	{
+		"emoji": "🦌",
+		"name": "deer",
+		"file": "deer",
+		"group": "mammal",
+		"source": "assets/Deer/Color/deer_color.svg"
+	},
+	{
+		"emoji": "🦬",
+		"name": "bison",
+		"file": "bison",
+		"group": "mammal",
+		"source": "assets/Bison/Color/bison_color.svg"
+	},
+	{
+		"emoji": "🐃",
+		"name": "water buffalo",
+		"file": "water-buffalo",
+		"group": "mammal",
+		"source": "assets/Water buffalo/Color/water_buffalo_color.svg"
+	},
+	{
+		"emoji": "🐗",
+		"name": "boar",
+		"file": "boar",
+		"group": "mammal",
+		"source": "assets/Boar/Color/boar_color.svg"
+	},
+	{
+		"emoji": "🐑",
+		"name": "sheep",
+		"file": "sheep",
+		"group": "mammal",
+		"source": "assets/Ewe/Color/ewe_color.svg"
+	},
+	{
+		"emoji": "🐐",
+		"name": "goat",
+		"file": "goat",
+		"group": "mammal",
+		"source": "assets/Goat/Color/goat_color.svg"
+	},
+	{
+		"emoji": "🐪",
+		"name": "dromedary camel",
+		"file": "dromedary-camel",
+		"group": "mammal",
+		"source": "assets/Camel/Color/camel_color.svg"
+	},
+	{
+		"emoji": "🐫",
+		"name": "bactrian camel",
+		"file": "bactrian-camel",
+		"group": "mammal",
+		"source": "assets/Two-hump camel/Color/two-hump_camel_color.svg"
+	},
+	{
+		"emoji": "🦙",
+		"name": "llama",
+		"file": "llama",
+		"group": "mammal",
+		"source": "assets/Llama/Color/llama_color.svg"
+	},
+	{
+		"emoji": "🦒",
+		"name": "giraffe",
+		"file": "giraffe",
+		"group": "mammal",
+		"source": "assets/Giraffe/Color/giraffe_color.svg"
+	},
+	{
+		"emoji": "🐘",
+		"name": "elephant",
+		"file": "elephant",
+		"group": "mammal",
+		"source": "assets/Elephant/Color/elephant_color.svg"
+	},
+	{
+		"emoji": "🦣",
+		"name": "mammoth",
+		"file": "mammoth",
+		"group": "mammal",
+		"source": "assets/Mammoth/Color/mammoth_color.svg"
+	},
+	{
+		"emoji": "🦏",
+		"name": "rhinoceros",
+		"file": "rhinoceros",
+		"group": "mammal",
+		"source": "assets/Rhinoceros/Color/rhinoceros_color.svg"
+	},
+	{
+		"emoji": "🦛",
+		"name": "hippopotamus",
+		"file": "hippopotamus",
+		"group": "mammal",
+		"source": "assets/Hippopotamus/Color/hippopotamus_color.svg"
+	},
+	{
+		"emoji": "🐀",
+		"name": "rat",
+		"file": "rat",
+		"group": "mammal",
+		"source": "assets/Rat/Color/rat_color.svg"
+	},
+	{
+		"emoji": "🐿️",
+		"name": "chipmunk",
+		"file": "chipmunk",
+		"group": "mammal",
+		"source": "assets/Chipmunk/Color/chipmunk_color.svg"
+	},
+	{
+		"emoji": "🦫",
+		"name": "beaver",
+		"file": "beaver",
+		"group": "mammal",
+		"source": "assets/Beaver/Color/beaver_color.svg"
+	},
+	{
+		"emoji": "🦔",
+		"name": "hedgehog",
+		"file": "hedgehog",
+		"group": "mammal",
+		"source": "assets/Hedgehog/Color/hedgehog_color.svg"
+	},
+	{
+		"emoji": "🦇",
+		"name": "bat",
+		"file": "bat",
+		"group": "mammal",
+		"source": "assets/Bat/Color/bat_color.svg"
+	},
+	{
+		"emoji": "🐻‍❄️",
+		"name": "polar bear",
+		"file": "polar-bear",
+		"group": "mammal",
+		"source": "assets/Polar bear/Color/polar_bear_color.svg"
+	},
+	{
+		"emoji": "🦥",
+		"name": "sloth",
+		"file": "sloth",
+		"group": "mammal",
+		"source": "assets/Sloth/Color/sloth_color.svg"
+	},
+	{
+		"emoji": "🦦",
+		"name": "otter",
+		"file": "otter",
+		"group": "mammal",
+		"source": "assets/Otter/Color/otter_color.svg"
+	},
+	{
+		"emoji": "🦨",
+		"name": "skunk",
+		"file": "skunk",
+		"group": "mammal",
+		"source": "assets/Skunk/Color/skunk_color.svg"
+	},
+	{
+		"emoji": "🦘",
+		"name": "kangaroo",
+		"file": "kangaroo",
+		"group": "mammal",
+		"source": "assets/Kangaroo/Color/kangaroo_color.svg"
+	},
+	{
+		"emoji": "🦡",
+		"name": "badger",
+		"file": "badger",
+		"group": "mammal",
+		"source": "assets/Badger/Color/badger_color.svg"
+	},
+	{
+		"emoji": "🦃",
+		"name": "turkey",
+		"file": "turkey",
+		"group": "bird",
+		"source": "assets/Turkey/Color/turkey_color.svg"
+	},
+	{
+		"emoji": "🐦",
+		"name": "bird",
+		"file": "bird",
+		"group": "bird",
+		"source": "assets/Bird/Color/bird_color.svg"
+	},
+	{
+		"emoji": "🕊️",
+		"name": "dove",
+		"file": "dove",
+		"group": "bird",
+		"source": "assets/Dove/Color/dove_color.svg"
+	},
+	{
+		"emoji": "🦅",
+		"name": "eagle",
+		"file": "eagle",
+		"group": "bird",
+		"source": "assets/Eagle/Color/eagle_color.svg"
+	},
+	{
+		"emoji": "🦆",
+		"name": "duck",
+		"file": "duck",
+		"group": "bird",
+		"source": "assets/Duck/Color/duck_color.svg"
+	},
+	{
+		"emoji": "🦢",
+		"name": "swan",
+		"file": "swan",
+		"group": "bird",
+		"source": "assets/Swan/Color/swan_color.svg"
+	},
+	{
+		"emoji": "🦤",
+		"name": "dodo",
+		"file": "dodo",
+		"group": "bird",
+		"source": "assets/Dodo/Color/dodo_color.svg"
+	},
+	{
+		"emoji": "🦩",
+		"name": "flamingo",
+		"file": "flamingo",
+		"group": "bird",
+		"source": "assets/Flamingo/Color/flamingo_color.svg"
+	},
+	{
+		"emoji": "🦚",
+		"name": "peacock",
+		"file": "peacock",
+		"group": "bird",
+		"source": "assets/Peacock/Color/peacock_color.svg"
+	},
+	{
+		"emoji": "🦜",
+		"name": "parrot",
+		"file": "parrot",
+		"group": "bird",
+		"source": "assets/Parrot/Color/parrot_color.svg"
+	},
+	{
+		"emoji": "🐦‍⬛",
+		"name": "blackbird",
+		"file": "blackbird",
+		"group": "bird",
+		"source": "assets/Blackbird/Color/blackbird_color.svg"
+	},
+	{
+		"emoji": "🪿",
+		"name": "goose",
+		"file": "goose",
+		"group": "bird",
+		"source": "assets/Goose/Color/goose_color.svg"
+	},
+	{
+		"emoji": "🐦‍🔥",
+		"name": "phoenix",
+		"file": "phoenix",
+		"group": "bird",
+		"source": "assets/Phoenix bird/Color/phoenix_bird_color.svg"
+	},
+	{
+		"emoji": "🐊",
+		"name": "crocodile",
+		"file": "crocodile",
+		"group": "reptile",
+		"source": "assets/Crocodile/Color/crocodile_color.svg"
+	},
+	{
+		"emoji": "🐢",
+		"name": "turtle",
+		"file": "turtle",
+		"group": "reptile",
+		"source": "assets/Turtle/Color/turtle_color.svg"
+	},
+	{
+		"emoji": "🦎",
+		"name": "lizard",
+		"file": "lizard",
+		"group": "reptile",
+		"source": "assets/Lizard/Color/lizard_color.svg"
+	},
+	{
+		"emoji": "🐍",
+		"name": "snake",
+		"file": "snake",
+		"group": "reptile",
+		"source": "assets/Snake/Color/snake_color.svg"
+	},
+	{
+		"emoji": "🦕",
+		"name": "sauropod",
+		"file": "sauropod",
+		"group": "reptile",
+		"source": "assets/Sauropod/Color/sauropod_color.svg"
+	},
+	{
+		"emoji": "🐋",
+		"name": "whale",
+		"file": "whale",
+		"group": "marine",
+		"source": "assets/Whale/Color/whale_color.svg"
+	},
+	{
+		"emoji": "🐬",
+		"name": "dolphin",
+		"file": "dolphin",
+		"group": "marine",
+		"source": "assets/Dolphin/Color/dolphin_color.svg"
+	},
+	{
+		"emoji": "🦭",
+		"name": "seal",
+		"file": "seal",
+		"group": "marine",
+		"source": "assets/Seal/Color/seal_color.svg"
+	},
+	{
+		"emoji": "🐟",
+		"name": "fish",
+		"file": "fish",
+		"group": "marine",
+		"source": "assets/Fish/Color/fish_color.svg"
+	},
+	{
+		"emoji": "🐠",
+		"name": "tropical fish",
+		"file": "tropical-fish",
+		"group": "marine",
+		"source": "assets/Tropical fish/Color/tropical_fish_color.svg"
+	},
+	{
+		"emoji": "🐡",
+		"name": "blowfish",
+		"file": "blowfish",
+		"group": "marine",
+		"source": "assets/Blowfish/Color/blowfish_color.svg"
+	},
+	{
+		"emoji": "🦈",
+		"name": "shark",
+		"file": "shark",
+		"group": "marine",
+		"source": "assets/Shark/Color/shark_color.svg"
+	},
+	{
+		"emoji": "🪸",
+		"name": "coral",
+		"file": "coral",
+		"group": "marine",
+		"source": "assets/Coral/Color/coral_color.svg"
+	},
+	{
+		"emoji": "🪼",
+		"name": "jellyfish",
+		"file": "jellyfish",
+		"group": "marine",
+		"source": "assets/Jellyfish/Color/jellyfish_color.svg"
+	},
+	{
+		"emoji": "🦀",
+		"name": "crab",
+		"file": "crab",
+		"group": "marine",
+		"source": "assets/Crab/Color/crab_color.svg"
+	},
+	{
+		"emoji": "🦞",
+		"name": "lobster",
+		"file": "lobster",
+		"group": "marine",
+		"source": "assets/Lobster/Color/lobster_color.svg"
+	},
+	{
+		"emoji": "🦐",
+		"name": "shrimp",
+		"file": "shrimp",
+		"group": "marine",
+		"source": "assets/Shrimp/Color/shrimp_color.svg"
+	},
+	{
+		"emoji": "🦑",
+		"name": "squid",
+		"file": "squid",
+		"group": "marine",
+		"source": "assets/Squid/Color/squid_color.svg"
+	},
+	{
+		"emoji": "🦪",
+		"name": "oyster",
+		"file": "oyster",
+		"group": "marine",
+		"source": "assets/Oyster/Color/oyster_color.svg"
+	},
+	{
+		"emoji": "🐌",
+		"name": "snail",
+		"file": "snail",
+		"group": "bug",
+		"source": "assets/Snail/Color/snail_color.svg"
+	},
+	{
+		"emoji": "🦋",
+		"name": "butterfly",
+		"file": "butterfly",
+		"group": "bug",
+		"source": "assets/Butterfly/Color/butterfly_color.svg"
+	},
+	{
+		"emoji": "🐛",
+		"name": "caterpillar",
+		"file": "caterpillar",
+		"group": "bug",
+		"source": "assets/Bug/Color/bug_color.svg"
+	},
+	{
+		"emoji": "🐜",
+		"name": "ant",
+		"file": "ant",
+		"group": "bug",
+		"source": "assets/Ant/Color/ant_color.svg"
+	},
+	{
+		"emoji": "🐝",
+		"name": "honeybee",
+		"file": "honeybee",
+		"group": "bug",
+		"source": "assets/Honeybee/Color/honeybee_color.svg"
+	},
+	{
+		"emoji": "🪲",
+		"name": "beetle",
+		"file": "beetle",
+		"group": "bug",
+		"source": "assets/Beetle/Color/beetle_color.svg"
+	},
+	{
+		"emoji": "🐞",
+		"name": "ladybird",
+		"file": "ladybird",
+		"group": "bug",
+		"source": "assets/Lady beetle/Color/lady_beetle_color.svg"
+	},
+	{
+		"emoji": "🦗",
+		"name": "cricket",
+		"file": "cricket",
+		"group": "bug",
+		"source": "assets/Cricket/Color/cricket_color.svg"
+	},
+	{
+		"emoji": "🪳",
+		"name": "cockroach",
+		"file": "cockroach",
+		"group": "bug",
+		"source": "assets/Cockroach/Color/cockroach_color.svg"
+	},
+	{
+		"emoji": "🕷️",
+		"name": "spider",
+		"file": "spider",
+		"group": "bug",
+		"source": "assets/Spider/Color/spider_color.svg"
+	},
+	{
+		"emoji": "🦂",
+		"name": "scorpion",
+		"file": "scorpion",
+		"group": "bug",
+		"source": "assets/Scorpion/Color/scorpion_color.svg"
+	},
+	{
+		"emoji": "🦟",
+		"name": "mosquito",
+		"file": "mosquito",
+		"group": "bug",
+		"source": "assets/Mosquito/Color/mosquito_color.svg"
+	},
+	{
+		"emoji": "🪰",
+		"name": "fly",
+		"file": "fly",
+		"group": "bug",
+		"source": "assets/Fly/Color/fly_color.svg"
+	},
+	{
+		"emoji": "🪱",
+		"name": "worm",
+		"file": "worm",
+		"group": "bug",
+		"source": "assets/Worm/Color/worm_color.svg"
+	}
+]
