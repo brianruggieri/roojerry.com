@@ -1,0 +1,11 @@
+# Artwork sources
+
+The 100 animal SVGs in `critters/` are Microsoft's Fluent Emoji **Color** drawings, vendored from [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) at commit `1ffb34c752ecf5d402f04cfb4b392c77f57c54bc`. MIT licence: `FLUENT-LICENSE.txt`. `critters/catalog.json` records the exact upstream file for every drawing. The source drawings are unchanged. The build namespaces their SVG IDs and composes them into original Times Critters branding.
+
+The collection preserves the original 20 emoji identities in their original order. It includes extinct and imaginary critters (including the original unicorn), birds, mammals, reptiles, marine animals, and insects; duplicate face/body drawings and baby variants are excluded.
+
+Research: [Pinterest Gimme Gummy](https://business.pinterest.com/pinterest-predicts/2026/gimme-gummy/), [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), and [Noto 3D design](https://blog.google/products-and-platforms/platforms/android/world-emoji-day-noto-3d/). Pinterest's tactile trend is a design reference, not a factual prediction about this app's audience. Noto was researched but no Noto artwork is included.
+
+UI type: Lilita One and Nunito from Google Fonts, locally hosted under their SIL Open Font Licences in `fonts/`.
+
+Brand lettering is rendered from those local font files by ImageMagick and embedded in the SVG compositions, so exported images do not depend on system-installed fonts. All other brand raster files are rendered from the composed SVGs by `brand/build.py`.
