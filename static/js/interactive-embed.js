@@ -75,12 +75,13 @@
     // Force layout before expanding
     void overlay.offsetHeight;
 
-    // Expand to fullscreen
+    // Expand: drop the inline preview rect so the CSS stage below the site bar
+    // takes over. It stays right through rotation and toolbar changes.
     requestAnimationFrame(function () {
-      frame.style.top = "0";
-      frame.style.left = "0";
-      frame.style.width = "100vw";
-      frame.style.height = "100vh";
+      frame.style.top = "";
+      frame.style.left = "";
+      frame.style.width = "";
+      frame.style.height = "";
       overlay.classList.add("is-expanded");
     });
 

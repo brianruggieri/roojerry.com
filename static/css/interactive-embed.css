@@ -119,12 +119,16 @@
 
 /* Native <dialog> shown via showModal() — lives in the browser top layer,
    so page stacking contexts (sections/body all carry z-index: 1) can never
-   paint over it. Reset the UA's centered fit-content box to full viewport. */
+   paint over it. Reset the UA's centered fit-content box to full viewport.
+   100dvh tracks the visible area as mobile browser toolbars come and go, so the
+   bottom of an experiment never sits under them. */
 .ie-overlay {
+  --ie-bar: 56px; /* site bar that holds the close button, above the frame */
   position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
+  height: 100dvh;
   max-width: none;
   max-height: none;
   border: 0;
@@ -151,7 +155,9 @@
   opacity: 1;
 }
 
-/* The interactive iframe — animates from preview rect to fullscreen */
+/* The interactive iframe — animates from the preview rect (set inline by
+   interactive-embed.js) to the stage below the bar (set here, so it follows
+   rotation and toolbar changes without any script) */
 .ie-overlay__frame {
   position: absolute;
   border: 0;
@@ -168,19 +174,59 @@
 }
 
 .ie-overlay.is-expanded .ie-overlay__frame {
+  top: var(--ie-bar);
+  left: 0;
+  width: 100%;
+  height: calc(100% - var(--ie-bar));
   opacity: 1;
   border-radius: 0;
   box-shadow: none;
 }
 
-/* Close button */
+/* Site bar: the only site chrome while an experiment is open. It sits outside
+   the frame, so experiments keep every corner of their own screen. */
+.ie-overlay__bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--ie-bar);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 6px;
+  background: var(--brand-dark);
+  opacity: 0;
+  transition: opacity 0.35s ease 0.4s;
+}
+
+.ie-overlay.is-expanded .ie-overlay__bar {
+  opacity: 1;
+}
+
+/* A phone on its side is short of height but has width to spare, so the bar moves
+   to the right edge. The close button stays in the same top-right corner. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .ie-overlay.is-expanded .ie-overlay__frame {
+    top: 0;
+    width: calc(100% - var(--ie-bar));
+    height: 100%;
+  }
+  .ie-overlay__bar {
+    left: auto;
+    bottom: 0;
+    width: var(--ie-bar);
+    height: auto;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 6px 0;
+  }
+}
+
+/* Close button, inside the bar */
 .ie-overlay__close {
-  position: fixed;
-  top: 16px;
-  right: 16px;
-  z-index: 10001;
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   background: rgb(var(--brand-rgb) / 0.85);
   border: 2px solid rgb(255 255 255 / 0.3);
@@ -274,7 +320,8 @@
   .ie-overlay__frame {
     transition: opacity 0.1s ease;
   }
-  .ie-overlay__close {
+  .ie-overlay__close,
+  .ie-overlay__bar {
     transition: opacity 0.1s ease;
   }
   .ie-fullscreen-active #sideNav,
@@ -298,16 +345,6 @@
   .ie-preview__play svg {
     width: 22px;
     height: 22px;
-  }
-  .ie-overlay__close {
-    top: 10px;
-    right: 10px;
-    width: 42px;
-    height: 42px;
-  }
-  .ie-overlay__close svg {
-    width: 16px;
-    height: 16px;
   }
 }
 
