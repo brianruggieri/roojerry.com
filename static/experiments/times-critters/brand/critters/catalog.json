@@ -866,5 +866,341 @@
 		"file": "jack-o-lantern",
 		"group": "fantasy",
 		"source": "assets/Jack-o-lantern/Color/jack-o-lantern_color.svg"
+	},
+	{
+		"emoji": "🐕",
+		"name": "walking dog",
+		"file": "walking-dog",
+		"group": "mammal",
+		"source": "assets/Dog/Color/dog_color.svg"
+	},
+	{
+		"emoji": "🐈",
+		"name": "walking cat",
+		"file": "walking-cat",
+		"group": "mammal",
+		"source": "assets/Cat/Color/cat_color.svg"
+	},
+	{
+		"emoji": "🐁",
+		"name": "scurrying mouse",
+		"file": "scurrying-mouse",
+		"group": "mammal",
+		"source": "assets/Mouse/Color/mouse_color.svg"
+	},
+	{
+		"emoji": "🐇",
+		"name": "hopping rabbit",
+		"file": "hopping-rabbit",
+		"group": "mammal",
+		"source": "assets/Rabbit/Color/rabbit_color.svg"
+	},
+	{
+		"emoji": "🐄",
+		"name": "dairy cow",
+		"file": "dairy-cow",
+		"group": "mammal",
+		"source": "assets/Cow/Color/cow_color.svg"
+	},
+	{
+		"emoji": "🐖",
+		"name": "farm pig",
+		"file": "farm-pig",
+		"group": "mammal",
+		"source": "assets/Pig/Color/pig_color.svg"
+	},
+	{
+		"emoji": "🐴",
+		"name": "horse face",
+		"file": "horse-face",
+		"group": "mammal",
+		"source": "assets/Horse face/Color/horse_face_color.svg"
+	},
+	{
+		"emoji": "🐒",
+		"name": "climbing monkey",
+		"file": "climbing-monkey",
+		"group": "mammal",
+		"source": "assets/Monkey/Color/monkey_color.svg"
+	},
+	{
+		"emoji": "🐅",
+		"name": "prowling tiger",
+		"file": "prowling-tiger",
+		"group": "mammal",
+		"source": "assets/Tiger/Color/tiger_color.svg"
+	},
+	{
+		"emoji": "🐲",
+		"name": "dragon face",
+		"file": "dragon-face",
+		"group": "reptile",
+		"source": "assets/Dragon face/Color/dragon_face_color.svg"
+	},
+	{
+		"emoji": "🐳",
+		"name": "spouting whale",
+		"file": "spouting-whale",
+		"group": "marine",
+		"source": "assets/Spouting whale/Color/spouting_whale_color.svg"
+	},
+	{
+		"emoji": "😺",
+		"name": "grinning cat",
+		"file": "grinning-cat",
+		"group": "mammal",
+		"source": "assets/Grinning cat/Color/grinning_cat_color.svg"
+	},
+	{
+		"emoji": "😸",
+		"name": "smiley cat",
+		"file": "grinning-cat-with-smiling-eyes",
+		"group": "mammal",
+		"source": "assets/Grinning cat with smiling eyes/Color/grinning_cat_with_smiling_eyes_color.svg"
+	},
+	{
+		"emoji": "😹",
+		"name": "giggling cat",
+		"file": "cat-with-tears-of-joy",
+		"group": "mammal",
+		"source": "assets/Cat with tears of joy/Color/cat_with_tears_of_joy_color.svg"
+	},
+	{
+		"emoji": "😻",
+		"name": "heart-eyes cat",
+		"file": "smiling-cat-with-heart-eyes",
+		"group": "mammal",
+		"source": "assets/Smiling cat with heart-eyes/Color/smiling_cat_with_heart-eyes_color.svg"
+	},
+	{
+		"emoji": "😼",
+		"name": "sly cat",
+		"file": "cat-with-wry-smile",
+		"group": "mammal",
+		"source": "assets/Cat with wry smile/Color/cat_with_wry_smile_color.svg"
+	},
+	{
+		"emoji": "😽",
+		"name": "kissing cat",
+		"file": "kissing-cat",
+		"group": "mammal",
+		"source": "assets/Kissing cat/Color/kissing_cat_color.svg"
+	},
+	{
+		"emoji": "🙀",
+		"name": "shocked cat",
+		"file": "weary-cat",
+		"group": "mammal",
+		"source": "assets/Weary cat/Color/weary_cat_color.svg"
+	},
+	{
+		"emoji": "😿",
+		"name": "crying cat",
+		"file": "crying-cat",
+		"group": "mammal",
+		"source": "assets/Crying cat/Color/crying_cat_color.svg"
+	},
+	{
+		"emoji": "😾",
+		"name": "grumpy cat",
+		"file": "pouting-cat",
+		"group": "mammal",
+		"source": "assets/Pouting cat/Color/pouting_cat_color.svg"
+	},
+	{
+		"emoji": "🙈",
+		"name": "see-no-evil monkey",
+		"file": "see-no-evil-monkey",
+		"group": "mammal",
+		"source": "assets/See-no-evil monkey/Color/see-no-evil_monkey_color.svg"
+	},
+	{
+		"emoji": "🙉",
+		"name": "hear-no-evil monkey",
+		"file": "hear-no-evil-monkey",
+		"group": "mammal",
+		"source": "assets/Hear-no-evil monkey/Color/hear-no-evil_monkey_color.svg"
+	},
+	{
+		"emoji": "🙊",
+		"name": "speak-no-evil monkey",
+		"file": "speak-no-evil-monkey",
+		"group": "mammal",
+		"source": "assets/Speak-no-evil monkey/Color/speak-no-evil_monkey_color.svg"
+	},
+	{
+		"emoji": "🧌",
+		"name": "troll",
+		"file": "troll",
+		"group": "fantasy",
+		"source": "assets/Troll/Color/troll_color.svg"
+	},
+	{
+		"emoji": "👹",
+		"name": "ogre",
+		"file": "ogre",
+		"group": "fantasy",
+		"source": "assets/Ogre/Color/ogre_color.svg"
+	},
+	{
+		"emoji": "👺",
+		"name": "goblin",
+		"file": "goblin",
+		"group": "fantasy",
+		"source": "assets/Goblin/Color/goblin_color.svg"
+	},
+	{
+		"emoji": "🧚",
+		"name": "fairy",
+		"file": "fairy",
+		"group": "fantasy",
+		"source": "assets/Person fairy/Default/Color/person_fairy_color_default.svg"
+	},
+	{
+		"emoji": "🧜",
+		"name": "merperson",
+		"file": "merperson",
+		"group": "fantasy",
+		"source": "assets/Person merpeople/Default/Color/person_merpeople_color_default.svg"
+	},
+	{
+		"emoji": "🧝",
+		"name": "elf",
+		"file": "elf",
+		"group": "fantasy",
+		"source": "assets/Person elf/Default/Color/person_elf_color_default.svg"
+	},
+	{
+		"emoji": "🧞",
+		"name": "genie",
+		"file": "genie",
+		"group": "fantasy",
+		"source": "assets/Person genie/Color/person_genie_color.svg"
+	},
+	{
+		"emoji": "🧛",
+		"name": "vampire",
+		"file": "vampire",
+		"group": "fantasy",
+		"source": "assets/Person vampire/Default/Color/person_vampire_color_default.svg"
+	},
+	{
+		"emoji": "🧟",
+		"name": "zombie",
+		"file": "zombie",
+		"group": "fantasy",
+		"source": "assets/Person zombie/Color/person_zombie_color.svg"
+	},
+	{
+		"emoji": "🧙",
+		"name": "mage",
+		"file": "mage",
+		"group": "fantasy",
+		"source": "assets/Person mage/Default/Color/person_mage_color_default.svg"
+	},
+	{
+		"emoji": "🦸",
+		"name": "superhero",
+		"file": "superhero",
+		"group": "fantasy",
+		"source": "assets/Person superhero/Default/Color/person_superhero_color_default.svg"
+	},
+	{
+		"emoji": "🦹",
+		"name": "supervillain",
+		"file": "supervillain",
+		"group": "fantasy",
+		"source": "assets/Person supervillain/Default/Color/person_supervillain_color_default.svg"
+	},
+	{
+		"emoji": "👼",
+		"name": "baby angel",
+		"file": "baby-angel",
+		"group": "fantasy",
+		"source": "assets/Baby angel/Default/Color/baby_angel_color_default.svg"
+	},
+	{
+		"emoji": "😈",
+		"name": "cheeky imp",
+		"file": "smiling-face-with-horns",
+		"group": "fantasy",
+		"source": "assets/Smiling face with horns/Color/smiling_face_with_horns_color.svg"
+	},
+	{
+		"emoji": "👿",
+		"name": "grumpy imp",
+		"file": "angry-face-with-horns",
+		"group": "fantasy",
+		"source": "assets/Angry face with horns/Color/angry_face_with_horns_color.svg"
+	},
+	{
+		"emoji": "🤡",
+		"name": "clown",
+		"file": "clown-face",
+		"group": "fantasy",
+		"source": "assets/Clown face/Color/clown_face_color.svg"
+	},
+	{
+		"emoji": "💀",
+		"name": "skull",
+		"file": "skull",
+		"group": "fantasy",
+		"source": "assets/Skull/Color/skull_color.svg"
+	},
+	{
+		"emoji": "☠️",
+		"name": "skull and bones",
+		"file": "skull-and-crossbones",
+		"group": "fantasy",
+		"source": "assets/Skull and crossbones/Color/skull_and_crossbones_color.svg"
+	},
+	{
+		"emoji": "💩",
+		"name": "silly poo",
+		"file": "pile-of-poo",
+		"group": "fantasy",
+		"source": "assets/Pile of poo/Color/pile_of_poo_color.svg"
+	},
+	{
+		"emoji": "🌞",
+		"name": "sunny face",
+		"file": "sun-with-face",
+		"group": "sky",
+		"source": "assets/Sun with face/Color/sun_with_face_color.svg"
+	},
+	{
+		"emoji": "🌚",
+		"name": "new moon",
+		"file": "new-moon-face",
+		"group": "sky",
+		"source": "assets/New moon face/Color/new_moon_face_color.svg"
+	},
+	{
+		"emoji": "🌝",
+		"name": "full moon",
+		"file": "full-moon-face",
+		"group": "sky",
+		"source": "assets/Full moon face/Color/full_moon_face_color.svg"
+	},
+	{
+		"emoji": "🌛",
+		"name": "first quarter moon",
+		"file": "first-quarter-moon-face",
+		"group": "sky",
+		"source": "assets/First quarter moon face/Color/first_quarter_moon_face_color.svg"
+	},
+	{
+		"emoji": "🌜",
+		"name": "last quarter moon",
+		"file": "last-quarter-moon-face",
+		"group": "sky",
+		"source": "assets/Last quarter moon face/Color/last_quarter_moon_face_color.svg"
+	},
+	{
+		"emoji": "🌬️",
+		"name": "windy face",
+		"file": "wind-face",
+		"group": "sky",
+		"source": "assets/Wind face/Color/wind_face_color.svg"
 	}
 ]
