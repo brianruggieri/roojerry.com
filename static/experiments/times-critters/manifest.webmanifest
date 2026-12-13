@@ -1,0 +1,28 @@
+{
+	"name": "Times Critters",
+	"short_name": "Critters",
+	"description": "Practice the times tables from 1 to 25. Each correct product catches a critter for your farm.",
+	"start_url": ".",
+	"display": "standalone",
+	"orientation": "any",
+	"background_color": "#ffcf33",
+	"theme_color": "#ffcf33",
+	"icons": [
+		{
+			"src": "brand/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "brand/icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		},
+		{
+			"src": "brand/icon-maskable-512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "maskable"
+		}
+	]
+}

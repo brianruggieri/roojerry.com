@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Times Critters">
+<rect width="512" height="512" rx="112" fill="#ffcf33"/><g transform="translate(256 256) scale(1.42) translate(-256 -226)"><g stroke="#1c1a3b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"><path d="M256 134 C340 134 394 184 394 250 C394 306 332 350 256 350 C180 350 118 306 118 250 C118 184 172 134 256 134 Z" transform="translate(0 16)" fill="#1c1a3b"/>
+	<path d="M150 222 L132 104 Q130 84 148 94 L246 152 Z" fill="#ff8a1f"/>
+	<path d="M362 222 L380 104 Q382 84 364 94 L266 152 Z" fill="#ff8a1f"/>
+	<path d="M160 190 L152 124 L208 158 Z" fill="#fffdf5" stroke="none"/>
+	<path d="M352 190 L360 124 L304 158 Z" fill="#fffdf5" stroke="none"/>
+	<path d="M256 134 C340 134 394 184 394 250 C394 306 332 350 256 350 C180 350 118 306 118 250 C118 184 172 134 256 134 Z" fill="#ff8a1f"/>
+	<path d="M127 276 C170 254 216 266 256 294 C296 266 342 254 385 276 C372 322 318 350 256 350 C194 350 140 322 127 276 Z" fill="#fffdf5" stroke="none"/>
+	<path d="M256 134 C340 134 394 184 394 250 C394 306 332 350 256 350 C180 350 118 306 118 250 C118 184 172 134 256 134 Z" fill="none"/>
+	<circle cx="204" cy="236" r="14" fill="#1c1a3b" stroke="none"/>
+	<circle cx="308" cy="236" r="14" fill="#1c1a3b" stroke="none"/>
+	<ellipse cx="256" cy="284" rx="17" ry="12" fill="#1c1a3b" stroke="none"/>
+	<path d="M234 306 Q256 326 278 306" fill="none" stroke-width="9"/></g></g>
+</svg>
