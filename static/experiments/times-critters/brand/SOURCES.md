@@ -9,3 +9,22 @@ Research: [Pinterest Gimme Gummy](https://business.pinterest.com/pinterest-predi
 UI type: Lilita One and Nunito from Google Fonts, locally hosted under their SIL Open Font Licences in `fonts/`.
 
 Brand lettering is rendered from those local font files by ImageMagick and embedded in the SVG compositions, so exported images do not depend on system-installed fonts. All other brand raster files are rendered from the composed SVGs by `brand/build.py`.
+
+## Asset suite
+
+| Surface | Source/export |
+| --- | --- |
+| Welcome illustration | `hero.svg` |
+| Loading screen and brand mark | `logo.svg`, `logo-1024.png` |
+| Browser and installed app | `favicon.svg`, 32/48 px favicons, 180 px Apple icon, 192/512 px app icons, 512 px maskable icon |
+| Portfolio preview | `poster.webp` / `poster.png`, 640 × 400 |
+| Portfolio launch and close controls | `embed.css`, scoped to `data-ie-theme="critters"` |
+| Link preview | `og-image.png`, 1200 × 630 |
+| Square social post | `social-square.png`, 1080 × 1080 |
+| Portrait social post | `social-portrait.png`, 1080 × 1350 |
+| Story | `social-story.png`, 1080 × 1920; lettering clear of top/bottom controls |
+| Wide banner | `header.png`, 1500 × 500 |
+| Horizontal wordmark | `lockup.png`, 1400 × 400 |
+| Collection reference | `critters-sheet.png`, all 100 animals |
+
+The build publishes the sharing kit with the app. Content hashes on artwork, font, and manifest URLs prevent an updated page from reusing earlier artwork in browser caches. Portfolio integrations must copy the whole `dist/` directory, copy `poster.webp` to their preview location, and version their preview, stylesheet, and iframe URLs too.

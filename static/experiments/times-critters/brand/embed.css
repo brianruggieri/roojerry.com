@@ -1,0 +1,67 @@
+/* Times Critters' portfolio controls. Scoped so other experiments keep their own look. */
+@font-face { font-family: CrittersLilita; src: url('fonts/lilita-one.ttf?v=26ad0d774041') format('truetype'); font-display: swap; }
+@font-face { font-family: CrittersNunito; src: url('fonts/nunito.ttf?v=bb55a5ca5c20') format('truetype'); font-weight: 600 900; font-display: swap; }
+[data-ie-theme="critters"] {
+	--critters-ink: #352052;
+	--critters-spring: cubic-bezier(.2,.8,.25,1.3);
+}
+.exp-tile[data-ie-theme="critters"] .exp-tile__media {
+	background: #eee3ff;
+	border-radius: 28px;
+	box-shadow: 0 8px 20px #63339b25;
+}
+.exp-tile[data-ie-theme="critters"] .exp-tile__cap {
+	font-family: CrittersNunito, ui-rounded, sans-serif;
+	color: var(--critters-ink);
+}
+.exp-tile[data-ie-theme="critters"] .exp-tile__cap b { font-family: CrittersLilita, ui-rounded, sans-serif; font-weight: 400; }
+.exp-tile[data-ie-theme="critters"] .exp-tile__play {
+	inset: auto 14px 14px auto;
+	width: auto;
+	height: 48px;
+	gap: 10px;
+	padding: 0 18px;
+	border-radius: 18px;
+	font: 800 16px CrittersNunito, ui-rounded, sans-serif;
+}
+.exp-tile[data-ie-theme="critters"] .exp-tile__play,
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__close {
+	color: white;
+	border: 0;
+	background: linear-gradient(#aa6af3, #7839de);
+	box-shadow: inset 0 3px 3px #d5b0ff, inset 0 -5px 7px #54239b70, 0 8px 16px #7134c532;
+	text-shadow: 0 1px 2px #54239b;
+	transition: transform .18s var(--critters-spring), box-shadow .18s;
+}
+.exp-tile[data-ie-theme="critters"] .exp-tile__play svg { width: 16px; height: 16px; }
+.exp-tile[data-ie-theme="critters"]:focus-visible,
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__close:focus-visible { outline: 3px solid #5522ae; outline-offset: 4px; }
+.exp-tile[data-ie-theme="critters"]:active .exp-tile__play,
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__close:active {
+	transform: translateY(2px) scale(.94, .9);
+	box-shadow: inset 0 3px 6px #54239b70, 0 2px 5px #63339b20;
+}
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__bar,
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__backdrop { background: #eee3ff; }
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__bar { padding-inline: 18px 8px; }
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__bar::before {
+	content: 'Times Critters';
+	margin-right: auto;
+	color: #7839de;
+	font: 400 24px CrittersLilita, ui-rounded, sans-serif;
+}
+.ie-overlay[data-ie-theme="critters"] .ie-overlay__close { border-radius: 16px; }
+@media (hover: hover) {
+	.exp-tile[data-ie-theme="critters"]:hover .exp-tile__play,
+	.ie-overlay[data-ie-theme="critters"] .ie-overlay__close:hover { transform: translateY(-2px) scale(1.04); }
+	.exp-tile[data-ie-theme="critters"]:active .exp-tile__play,
+	.ie-overlay[data-ie-theme="critters"] .ie-overlay__close:active { transform: translateY(2px) scale(.94, .9); }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+	.ie-overlay[data-ie-theme="critters"] .ie-overlay__bar { padding: 6px 0; }
+	.ie-overlay[data-ie-theme="critters"] .ie-overlay__bar::before { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.exp-tile[data-ie-theme="critters"] .exp-tile__play,
+	.ie-overlay[data-ie-theme="critters"] .ie-overlay__close { transition: none; transform: none !important; }
+}
