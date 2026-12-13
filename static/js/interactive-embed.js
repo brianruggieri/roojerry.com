@@ -23,6 +23,26 @@
 
   var isOpen = false;
   var activeOrigin = null;
+  var closeTimer = null;
+
+  /* Every iframe navigation after its first one adds an entry to the tab's
+     joint session history. If close loaded about:blank into the same frame and
+     the next open loaded the experiment again, browser Back (or a swipe) would
+     only step the hidden frame back to about:blank inside the still-open
+     overlay: a blank, themed screen. So each session gets a fresh iframe whose
+     first navigation replaces its initial blank page and adds nothing. */
+  function freshFrame() {
+    var next = frame.cloneNode(false);
+    next.setAttribute("src", "about:blank");
+    next.removeAttribute("style");
+    frame.replaceWith(next);
+    frame = next;
+  }
+
+  // A page restored from history without the back/forward cache comes back
+  // with the overlay closed, but the browser may reload the experiment the
+  // frame last showed into it. Start every fresh page load from a clean frame.
+  freshFrame();
 
   /* ── Helpers ── */
 
@@ -104,21 +124,26 @@
     document.body.classList.remove("ie-fullscreen-active");
 
     // Wait for transition, then tear down
+    var closing = frame;
     var onEnd = function () {
-      frame.removeEventListener("transitionend", onEnd);
+      closing.removeEventListener("transitionend", onEnd);
+      clearTimeout(closeTimer);
+      closeTimer = null;
       overlay.close();
       delete overlay.dataset.ieTheme;
-      // Unload iframe to free resources
-      frame.src = "about:blank";
+      // Unload the experiment to free resources, without adding history
+      freshFrame();
       unlockScroll();
       isOpen = false;
       activeOrigin = null;
     };
 
-    frame.addEventListener("transitionend", onEnd);
+    closing.addEventListener("transitionend", onEnd);
 
-    // Fallback timeout if transitionend doesn't fire (matches slowest CSS transition)
-    setTimeout(function () {
+    // Fallback timeout if transitionend doesn't fire (matches slowest CSS transition).
+    // onEnd clears it, so it can never tear down an overlay reopened after this close.
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(function () {
       if (isOpen) {
         onEnd();
       }
