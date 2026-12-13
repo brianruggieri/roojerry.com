@@ -6,6 +6,8 @@ The collection preserves the original 20 emoji identities in their original orde
 
 Research: [Pinterest Gimme Gummy](https://business.pinterest.com/pinterest-predicts/2026/gimme-gummy/), [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), and [Noto 3D design](https://blog.google/products-and-platforms/platforms/android/world-emoji-day-noto-3d/). Pinterest's tactile trend is a design reference, not a factual prediction about this app's audience. Noto was researched but no Noto artwork is included.
 
+`peek.svg` is the matching Fluent Emoji Color magnifying glass tilted left, from `assets/Magnifying glass tilted left/Color/magnifying_glass_tilted_left_color.svg` at the same pinned commit and under the same MIT licence. It marks studied facts, not captured critters.
+
 UI type: Lilita One and Nunito from Google Fonts, locally hosted under their SIL Open Font Licences in `fonts/`.
 
 Brand lettering is rendered from those local font files by ImageMagick and embedded in the SVG compositions, so exported images do not depend on system-installed fonts. All other brand raster files are rendered from the composed SVGs by `brand/build.py`.

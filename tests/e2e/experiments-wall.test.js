@@ -35,6 +35,32 @@ await runTest('Escape closes the overlay and unloads the iframe', async () => {
 	if (src !== 'about:blank') throw new Error(`frame not unloaded: ${src}`);
 });
 
+await runTest('open, close and reopen add no history, so Back never strands a blank overlay', async () => {
+	// Reusing one iframe made every later load a joint-session-history entry: Back then
+	// stepped only the iframe to about:blank inside the still-open overlay.
+	await page.goto(BASE_URL, { waitUntil: 'networkidle0' });
+	const start = await page.evaluate(() => history.length);
+	for (let i = 0; i < 3; i++) {
+		await page.click('.exp-tile--play');
+		await page.waitForSelector('#ie-overlay[open]', { timeout: 3000 });
+		await page.click('.ie-overlay__close');
+		await page.waitForFunction(() => !document.getElementById('ie-overlay').open, { timeout: 3000 });
+	}
+	await page.click('.exp-tile--play');
+	await page.waitForSelector('#ie-overlay[open]', { timeout: 3000 });
+	const after = await page.evaluate(() => history.length);
+	if (after !== start) throw new Error(`history grew from ${start} to ${after}`);
+	// Close, then reopen before the 1s teardown fallback: the stale timer must not close it.
+	await page.click('.ie-overlay__close');
+	await page.waitForFunction(() => !document.getElementById('ie-overlay').open, { timeout: 3000 });
+	await page.click('.exp-tile--play');
+	await page.waitForSelector('#ie-overlay[open]', { timeout: 3000 });
+	await new Promise(r => setTimeout(r, 1200));
+	if (!await page.$eval('#ie-overlay', o => o.open)) throw new Error('reopened overlay closed by a stale timer');
+	await page.click('.ie-overlay__close');
+	await page.waitForFunction(() => !document.getElementById('ie-overlay').open, { timeout: 3000 });
+});
+
 await runTest('phone: close button sits in its bar, never over the experiment', async () => {
 	// Experiments put their own controls in the corners, so the site's close button
 	// must stay outside the frame at every size.
