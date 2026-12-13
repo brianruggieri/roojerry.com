@@ -14,7 +14,7 @@ Brand lettering is rendered from those local font files by ImageMagick and embed
 
 | Surface | Source/export |
 | --- | --- |
-| Welcome illustration | `hero.svg` |
+| Welcome illustration | `hero.svg` (static), `welcome/*.svg` (individual layers for web motion) |
 | Loading screen and brand mark | `logo.svg`, `logo-1024.png` |
 | Browser and installed app | `favicon.svg`, 32/48 px favicons, 180 px Apple icon, 192/512 px app icons, 512 px maskable icon |
 | Portfolio preview | `poster.webp` / `poster.png`, 640 × 400 |

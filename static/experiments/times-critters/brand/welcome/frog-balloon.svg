@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="720" viewBox="0 0 1024 720" role="img" aria-label="Times Critters"><defs>
+<radialGradient id="pink" cx="32%" cy="20%" r="80%"><stop stop-color="#ffc5e6"/><stop offset=".45" stop-color="#fc7bbc"/><stop offset="1" stop-color="#e72f8b"/></radialGradient>
+<radialGradient id="mint" cx="30%" cy="15%" r="85%"><stop stop-color="#e8fff1"/><stop offset=".45" stop-color="#9ef2cc"/><stop offset="1" stop-color="#40cba8"/></radialGradient>
+<radialGradient id="grape" cx="30%" cy="10%" r="90%"><stop stop-color="#d7b4ff"/><stop offset=".45" stop-color="#a96df3"/><stop offset="1" stop-color="#7431d2"/></radialGradient>
+<radialGradient id="yellow" cx="30%" cy="10%" r="90%"><stop stop-color="#fffbcf"/><stop offset=".5" stop-color="#ffe27b"/><stop offset="1" stop-color="#f6b534"/></radialGradient>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#582a88" flood-opacity=".18"/></filter>
+<filter id="bead" x="-80%" y="-80%" width="260%" height="300%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#582a88" flood-opacity=".18"/></filter>
+</defs><g filter="url(#soft)"><circle cx="270" cy="510" r="142" fill="url(#mint)"/><ellipse cx="233.07999999999998" cy="417.7" rx="41.18" ry="15.62" transform="rotate(-24 233.07999999999998 417.7)" fill="white" opacity=".6"/></g></svg>
