@@ -579,7 +579,6 @@
     background: var(--bg-mid);
     border-radius: var(--radius-md);
     padding: 1.25rem 1.1rem;
-    border-left: 3px solid var(--accent);
     transition: box-shadow 0.2s ease;
 }
 

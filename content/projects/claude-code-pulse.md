@@ -1,6 +1,7 @@
 ---
 title: "Claude Code Pulse"
 subtitle: "ccp"
+blurb: "Puts each Claude Code agent's current task in its terminal pane's title bar."
 description: "A CLI wrapper that hooks into Claude Code's lifecycle events and writes live context (branch, task, status) into each terminal pane's title bar. Built for multi-agent workflows."
 tagline: "See what every agent is doing. At a glance."
 tags: ["Bash", "CLI Tooling", "Claude Code Hooks", "iTerm2", "macOS"]

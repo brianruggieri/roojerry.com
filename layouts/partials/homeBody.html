@@ -1,0 +1,24 @@
+{{/* Home page body, as a partial so another layout (a design variant, for
+     example) can render the real home page with its own stylesheet. */}}
+{{ $site := .Site }}
+  {{ partial "about.html" .}}
+  {{ $subprojects := slice "creations" "contributions" }}
+  {{ $sections := slice "publications" "blog" }}
+  {{ range .Site.Params.sections }}
+    {{ $sectionName := . }}
+    {{ if in $subprojects . }}
+      {{ with $site.GetPage "section" (printf "projects/%s" .) }}
+        {{ .Scratch.Set "sectionId" $sectionName }}
+        {{ partial "sectionSummary" . }}
+      {{ end }}
+    {{ else if eq . "projects" }}
+      {{ partial "experimentsWall.html" $site }}
+    {{ else if in $sections . }}
+      {{ with $site.GetPage "section" . }}
+        {{ .Scratch.Set "sectionId" $sectionName }}
+        {{ partial "sectionSummary" . }}
+      {{ end }}
+    {{ else }}
+      {{ partial (printf "portfolio/%s" . ) $site }}
+    {{ end }}
+  {{ end }}

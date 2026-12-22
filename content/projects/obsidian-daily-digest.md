@@ -1,6 +1,7 @@
 ---
 title: "Daily Digest"
 subtitle: "for Obsidian"
+blurb: "Turns your browser history and coding sessions into one Obsidian note a day."
 tags: ["TypeScript", "SQLite / WASM", "Obsidian API", "Anthropic Claude", "Ollama"]
 statusLabel: "Awaiting Obsidian Community Review"
 github: "https://github.com/brianruggieri/obsidian-daily-digest"
