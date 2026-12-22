@@ -29,6 +29,7 @@ const fixtureName = 'zz-story-fixture';
 const fixtureFile = join(ROOT, 'content', 'projects', `${fixtureName}.md`);
 const goodA = '/img/projects/teightysix/story/alphabet.png';
 const goodB = '/img/projects/teightysix/story/mascot-bake-off.png';
+const figSrc = '/img/projects/curling/aiming-hud-test.webp';
 writeFileSync(fixtureFile, [
 	'---',
 	'title: "Story fixture"',
@@ -45,6 +46,14 @@ writeFileSync(fixtureFile, [
 	'    text: "This entry is complete and must render second."',
 	`  - src: "${goodA}"`,
 	'    title: "No text"',
+	'figures:',
+	'  - title: "Text only"',
+	'    text: "This group has no figures yet, so only its heading and text render."',
+	'  - title: "With a figure"',
+	'    text: "This group has one figure."',
+	'    figures:',
+	`      - src: "${figSrc}"`,
+	'        caption: "A literal caption that is also the alt text."',
 	'---',
 	'',
 ].join('\n'));
@@ -74,6 +83,28 @@ try {
 	await runTest('story images are lazy and have alt text', async () => {
 		const bad = await page.$$eval('.story-strip__row img', imgs => imgs.filter(i => i.loading !== 'lazy' || !i.alt).length);
 		if (bad) throw new Error(`${bad} story images missing lazy/alt`);
+	});
+
+	// Figure groups (front matter `figures:`): a group with no figures keeps its
+	// heading and text, each image reserves its real size, carries its caption as
+	// alt text, and opens in the shared lightbox.
+	await runTest('figure groups render text-only groups, sized captioned images and the lightbox', async () => {
+		const groups = await page.$$eval('.fig-group', els => els.map(g => ({
+			title: g.querySelector('.fig-group__title')?.textContent.trim(),
+			text: !!g.querySelector('.fig-group__text')?.textContent.trim(),
+			figs: g.querySelectorAll('.fig-item').length,
+		})));
+		const got = groups.map(g => `${g.title}:${g.text}:${g.figs}`).join('|');
+		if (got !== 'Text only:true:0|With a figure:true:1') throw new Error(`groups ${got}`);
+		const img = await page.$eval('.fig-item img', i => ({ w: i.getAttribute('width'), h: i.getAttribute('height'), alt: i.alt, lazy: i.loading }));
+		if (img.w !== '1280' || img.h !== '960') throw new Error(`size attrs ${img.w}x${img.h}, want 1280x960`);
+		if (img.alt !== 'A literal caption that is also the alt text.' || img.lazy !== 'lazy') throw new Error(`alt/lazy ${img.alt} ${img.lazy}`);
+		const cap = await page.$eval('.fig-item figcaption', el => el.textContent.trim());
+		if (cap !== img.alt) throw new Error(`caption ${cap}`);
+		await page.$eval('.fig-item__zoom', el => el.scrollIntoView());
+		await page.click('.fig-item__zoom');
+		await page.waitForSelector('.shot-lightbox[open]', { timeout: 3000 });
+		await page.keyboard.press('Escape');
 	});
 } finally {
 	unlinkSync(fixtureFile);
