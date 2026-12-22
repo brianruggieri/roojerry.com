@@ -16,11 +16,13 @@ year: "2026"
 #   tags: PyMuPDF, OpenCV and the parser stages are from the v0.1.0 changelog: C4 (stated)
 #   results books draw each shot as a house diagram with thrower, type, rotation, score: C1, C9
 #   one JSON row per shot, its fields: facts.md "What it is" item 1
-#   738,055 rows, 129 files, contract 2.3.0, years 2004-2026: C6
+#   738,055 rows in 128 JSONL files, contract 2.3.0, years 2004-2026: C6 (file count corrected 2026-12-21;
+#   the folder also holds manifest.json)
 #   185 events, 219 books with shot panels: C5
 #   "Promotion Take-out" and "Hit and Roll" become TAKEOUT: C10
 #   house-bottom pages, x mirrored on about half the corpus before 2.3.0: C7
-#   five Bevy-free libraries, boundary check, 650-test gate: L1, L5, L6
+#   five Bevy-free libraries, boundary check: L1, L6. Gate count measured 2026-12-21: scripts/check-libs.sh
+#   at pub a4ac2bc7 in a temp clone, CARGO_JOBS=4, exit 0: 661 passed, 0 failed, 4 ignored (L5 corrected)
 #   calibrator reads the curlit export: L8a
 #   Bevy curl constant 0.022646 fit in May 2026 on 16,943 draws, 7,537 held out,
 #     from the predecessor pipeline: L8
@@ -46,7 +48,7 @@ figures:
   - title: "Results books to shot rows"
     text: "The parser, curlit, is written in Python. It reads each game page of a results book and writes one row per shot: stone positions before and after the shot, shot type, curl direction, quality and thrower. Its manifest lists 185 events and 219 books with shot panels. The rows lose some of the book's wording: “Promotion Take-out” and “Hit and Roll” both become TAKEOUT."
   - title: "Rust libraries and the Bevy game"
-    text: "Five shared libraries hold the physics, types, rules, AI and a shot lab, with no Bevy code in them; a check fails the build if Bevy, the game or a tooling crate enters their dependency tree. Their gate runs 650 tests. The Bevy game on top has player against player, player against AI and AI against AI, three AI difficulty tiers, four-player and mixed doubles rules, and a puzzle mode. The only Bevy image here is a test render; a fresh capture of the game's own screens came back blank."
+    text: "Five shared libraries hold the physics, types, rules, AI and a shot lab, with no Bevy code in them; a check fails the build if Bevy, the game or a tooling crate enters their dependency tree. Their gate, run on 2026-12-21 at commit a4ac2bc7, passed 661 tests, with 4 ignored. The Bevy game on top has player against player, player against AI and AI against AI, three AI difficulty tiers, four-player and mixed doubles rules, and a puzzle mode. The only Bevy image here is a test render; a fresh capture of the game's own screens came back blank."
     shape: "wide"
     figures:
       - src: "/img/projects/curling/aiming-hud-test.webp"

@@ -20,7 +20,8 @@ year: "2026"
 #   read-only, no editing, no sync, no telemetry: F3
 #   no network code (a source search, not a runtime test): F4, F5
 #   everything read from the app bundle: F6
-#   hybrid search, RRF k = 60, 25 per list, rerank top 16, show top 8: F12
+#   hybrid search, three candidate lists, RRF k = 60, 25 per list, rerank top 16, show top 8: F12
+#   PDF page numbers and the reader apply to manual results only: F12, F32 (corrected 2026-12-21)
 #   Swift search checked against Python fixtures: F13
 #   bge-small-en-v1.5, 384 dimensions; MiniLM-L-6 cross-encoder; fp16, CPU-only: F15, F16
 #   63 MB and 43 MB Core ML packages: F17. Embed hash recorded in corpus.db: F18
@@ -49,7 +50,7 @@ features:
     desc: "One vector search over both databases and one SQLite FTS5 keyword search per database, merged by reciprocal rank fusion. A cross-encoder reranks the top 16 and the app shows the top eight."
   - icon: "fas fa-file-code"
     title: "Opens at the page"
-    desc: "Every result carries its PDF page number. Tap it and the reader, built on Apple's PDFKit, opens the manual at that page."
+    desc: "A result from the manuals carries its PDF page number. Tap it and the reader, built on Apple's PDFKit, opens the manual at that page."
   - icon: "fas fa-columns"
     title: "The van record"
     desc: "A hand-kept, append-only log of 131 lines builds the second database: 31 parts, six build-note sections and 34 log entries, shown by system and as a service history."
@@ -80,7 +81,7 @@ figures:
 
 A converted van comes with a stack of paper: 33 manuals and spec sheets from about ten makers, for one 2018 Ford Transit conversion. Athena puts all of them, with the van's build notes, equipment and service history, on an iPhone, and searches them on the phone. Type "tire pressure" and it returns the relevant pages from the manuals, each with its PDF page number, and opens the PDF at that page.
 
-It comes in two parts. A Python pipeline on a Mac turns the PDFs into 5,204 searchable chunks in one SQLite database, and turns a hand-kept, append-only log of the van into a second. A read-only SwiftUI app carries both databases, the PDFs and two small Core ML models inside the app: an embedder and a cross-encoder reranker. Each search runs keyword matching and vector matching side by side, merges the two lists and lets the reranker pick the order.
+It comes in two parts. A Python pipeline on a Mac turns the PDFs into 5,204 searchable chunks in one SQLite database, and turns a hand-kept, append-only log of the van into a second. A read-only SwiftUI app carries both databases, the PDFs and two small Core ML models inside the app: an embedder and a cross-encoder reranker. Each search runs one vector search over both databases and a keyword search in each, merges the three lists and lets the reranker pick the order.
 
 The first plan used ONNX Runtime. On the day it was needed, its Swift package repositories returned 404 on GitHub, so the models moved to Core ML and the corpus was re-embedded, which took 18 seconds on the Mac. An earlier Android build had shown that a phone's own SQLite can lack full-text search: the database opened, then every search failed. So the iPhone app bundles its own SQLite built with FTS5. Vectors computed on the phone have to match the ones the Mac stored, so both run CPU-only on pinned toolchains, and the corpus records the hash of the model that embedded it.
 
