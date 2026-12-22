@@ -142,6 +142,10 @@
       <section class="fig-group"{{ with .title }} aria-label="{{ . }}"{{ end }}>
         {{ with .title }}<h4 class="fig-group__title">{{ . }}</h4>{{ end }}
         {{ with .text }}<p class="fig-group__text">{{ . }}</p>{{ end }}
+        {{/* Optional credit line: text, a linked name, and an optional sentence after it. */}}
+        {{ with .credit }}
+        <p class="fig-group__credit">{{ .text }} <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ with .after }}. {{ . }}{{ end }}</p>
+        {{ end }}
         {{ with .figures }}
         <div class="fig-group__grid fig-group__grid--{{ $shape }}">
           {{ range . }}

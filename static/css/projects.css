@@ -1284,6 +1284,19 @@
     margin: 0 0 1.1rem;
     max-width: 65ch;
 }
+.fig-group__credit {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    margin: -0.4rem 0 1.1rem;
+    max-width: 65ch;
+}
+.fig-group__credit a {
+    margin: 0; /* a site-wide mobile rule adds 4px each side, which spaces the link off its punctuation */
+    color: var(--brand);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
 .fig-group__grid {
     display: grid;
     gap: 1.75rem 1.25rem;
