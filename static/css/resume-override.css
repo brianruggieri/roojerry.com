@@ -6,11 +6,10 @@
 ========================= */
 
 .resume-glass-card {
-  overflow: hidden; /* clips ::before accent stripe to border-radius corners */
   background: rgb(255 255 255 / 0.45);
   border-radius: var(--radius-lg);
   margin-bottom: 2rem;
-  padding: 1.75rem 2rem 1.75rem 2.5rem;
+  padding: var(--card-pad-y) var(--card-pad-x);
   box-shadow: var(--shadow-card);
   transition:
     transform 0.25s ease,
@@ -18,22 +17,28 @@
   position: relative;
 }
 
-/* Accent stripe — matches project card */
-.resume-glass-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 3px;
-  height: 100%;
-  background: var(--accent);
-  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+/* Accent rule: the accent marks something that happens or is alive, never
+   decoration. Fill (--accent) on dark surfaces and badges; ink
+   (--accent-ink) for text and lines on light ones. On hover the card answers
+   with a tinted outline and an underline under its title. */
+@media (hover: hover) {
+  .resume-glass-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      var(--shadow-card-hover),
+      0 0 0 1px rgb(var(--accent-ink-rgb) / 0.35);
+  }
+  .resume-glass-card:hover h3 {
+    text-decoration-color: var(--accent-ink);
+  }
 }
 
-.resume-glass-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-card-hover);
+.resume-glass-card h3 {
+  text-decoration: underline 2px transparent;
+  text-underline-offset: 5px;
+  transition: text-decoration-color 0.2s ease;
 }
+
 
 /* Keep the drummer in the heading's free space, clear of the resume text. */
 .uga-heading {
@@ -119,8 +124,8 @@
   }
   .education-uga .resume-date {
     position: absolute;
-    top: 1.75rem;
-    right: 2rem;
+    top: var(--card-pad-y);
+    right: var(--card-pad-x);
     padding-left: 0;
   }
 }
@@ -152,15 +157,10 @@
    Skills Section — Layout, padding, pills, stripes
 ========================= */
 
-/* Featured (full-width) AI card — sits above the grid, small gap below */
+/* Featured (full-width) AI card — sits above the grid, small gap below.
+   Padding comes from the shared card step (--card-pad-*). */
 #skills .skills-card--featured {
-  padding: 1.25rem 1.5rem 1.25rem 2rem;
   margin-bottom: 1.25rem;
-}
-
-/* Grid cards: less top padding, left padding just clears the 3px stripe */
-#skills .resume-glass-grid .resume-glass-card {
-  padding: 0.85rem 1.25rem 1.1rem 1.5rem;
 }
 
 /* Pill list — flex for centered wrapping */
@@ -192,6 +192,13 @@
 #skills .resume-glass-card ul li.list-inline-item:hover {
   background: var(--accent);
   border-color: var(--accent);
+  color: var(--brand-dark); /* white on the green fill is 2:1 */
+}
+
+/* Dates carry the accent as ink */
+.resume-glass-card .resume-date .text-primary {
+  color: var(--accent-ink) !important; /* Bootstrap's .text-primary is !important */
+  font-weight: 600;
 }
 
 /* Date column — keep it from wrapping too tightly */
@@ -206,6 +213,9 @@
   }
   .resume-glass-card:hover {
     transform: none;
+  }
+  .resume-glass-card h3 {
+    transition: none;
   }
 }
 
@@ -289,7 +299,7 @@ h1 .text-primary {
 }
 
 .tagline-chip {
-  color: var(--accent);
+  color: var(--accent-ink); /* the fill green is 2:1 on the light page */
   font-style: italic;
   font-weight: 700;
   /* Prevent mid-phrase word breaks; line breaks fall at separator dots only */

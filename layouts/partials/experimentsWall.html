@@ -8,7 +8,7 @@
 		{{- if gt (len $flagged) 0 -}}{{- $showpiece = index $flagged.ByWeight 0 -}}{{- end -}}
 		{{- $experiments := (.GetPage "section" "experiments").Pages.ByWeight -}}
 
-		<h2 class="mb-4">{{ i18n "projects" }}</h2>
+		<h2 class="mb-5">{{ i18n "projects" }}</h2>
 		{{- with $showpiece -}}
 			{{ partial "showpieceTile.html" . }}
 		{{- end -}}
