@@ -304,7 +304,9 @@
 			const r = ratio(c, bg);
 			const s = document.createElement('span');
 			s.textContent = `${r.toFixed(1)} ${label}`;
-			s.dataset.pass = r >= 4.5 ? 'yes' : 'no';
+			// A literal class (not a data attribute set from script) so the
+			// production PurgeCSS pass sees it in the HTML and keeps its style.
+			if (r < 4.5) s.className = 'ds-contrast__fail';
 			s.title = r >= 4.5 ? 'Passes 4.5:1 for body text' : 'Below 4.5:1 for body text';
 			contrast.appendChild(s);
 		});

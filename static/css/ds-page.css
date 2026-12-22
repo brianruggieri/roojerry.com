@@ -45,8 +45,7 @@
 	margin: 0 0 1rem;
 }
 
-.ds code,
-.ds-code {
+.ds code {
 	font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 	font-size: 0.8rem;
 	color: var(--brand-dark);
@@ -130,7 +129,7 @@
 	background: #fff;
 }
 
-.ds-contrast span[data-pass="no"] {
+.ds-contrast .ds-contrast__fail {
 	color: var(--muted);
 	background: transparent;
 	text-decoration: line-through;
