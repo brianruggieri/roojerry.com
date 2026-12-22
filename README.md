@@ -6,11 +6,13 @@ Personal portfolio and resume site for Brian Ruggieri — [roojerry.com](https:/
 [![Last commit](https://img.shields.io/github/last-commit/brianruggieri/roojerry.com?style=flat-square)](https://github.com/brianruggieri/roojerry.com/commits/main)
 [![Built with Hugo](https://img.shields.io/badge/built%20with-Hugo-FF4088?style=flat-square&logo=hugo&logoColor=white)](https://gohugo.io)
 
-**Lighthouse** (last run: 2026-06-20)
-[![Performance](https://img.shields.io/badge/Performance-90-brightgreen?style=flat-square&logo=lighthouse&logoColor=white)](https://github.com/brianruggieri/roojerry.com/issues)
+**Lighthouse** (last run: 2026-12-21; mobile, median of 3)
+[![Performance](https://img.shields.io/badge/Performance-88-brightgreen?style=flat-square&logo=lighthouse&logoColor=white)](https://github.com/brianruggieri/roojerry.com/issues)
 [![Accessibility](https://img.shields.io/badge/Accessibility-100-brightgreen?style=flat-square&logo=lighthouse&logoColor=white)](https://github.com/brianruggieri/roojerry.com/issues)
 [![Best Practices](https://img.shields.io/badge/Best%20Practices-100-brightgreen?style=flat-square&logo=lighthouse&logoColor=white)](https://github.com/brianruggieri/roojerry.com/issues)
 [![SEO](https://img.shields.io/badge/SEO-100-brightgreen?style=flat-square&logo=lighthouse&logoColor=white)](https://github.com/brianruggieri/roojerry.com/issues)
+
+Measured against the live home page with `npx lighthouse@13.0.3 https://www.roojerry.com --chrome-flags="--headless"` (Lighthouse's default mobile preset and throttling), the same command as the 2026-06-20 run, repeated three times; the badges show the median.
 
 ![Site screenshot](docs/img/readme/about-hero.png)
 
