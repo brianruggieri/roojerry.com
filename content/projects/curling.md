@@ -37,27 +37,44 @@ year: "2026"
 #   prebuilt libraries for Mac, iOS, Android, Win64: U4. Pinned physics revision: U6
 #   gate suite contents: U7. Grader against the shot rows: U10
 #   Windows shipping and Android untested, no releases: U11, facts.md "Not true yet"
-#   an artist made the stone model and textures (not named, per the pack): U12
+#   an artist made the stone model and textures: U12. On 2026-12-21 the owner approved a visible
+#   credit to Jef (GitHub @Fry-Dilly) and confirmed the Bevy stone is his work too
+#   images 05, 07, 08, 09 and their captions: images.md entries 05, 07, 08, 09
 #   repositories private, nothing to download or play: facts.md "Not true yet"
 #
-# Figure slots. Each group below is a stage; images held for the owner's decision
-# go into the group named in the pull request that added this page. Until then a
-# group without figures renders its text alone.
+# Figure slots. Each group below is a stage. Still held for the owner's decision:
+# the results-book crop and the curlit storyboard (pack images 03 and 04), which go
+# in the first group; until then that group renders its text alone.
 figuresHeading: "Stage by stage"
 figures:
   - title: "Results books to shot rows"
     text: "The parser, curlit, is written in Python. It reads each game page of a results book and writes one row per shot: stone positions before and after the shot, shot type, curl direction, quality and thrower. Its manifest lists 185 events and 219 books with shot panels. The rows lose some of the book's wording: “Promotion Take-out” and “Hit and Roll” both become TAKEOUT."
   - title: "Rust libraries and the Bevy game"
-    text: "Five shared libraries hold the physics, types, rules, AI and a shot lab, with no Bevy code in them; a check fails the build if Bevy, the game or a tooling crate enters their dependency tree. Their gate, run on 2026-12-21 at commit a4ac2bc7, passed 661 tests, with 4 ignored. The Bevy game on top has player against player, player against AI and AI against AI, three AI difficulty tiers, four-player and mixed doubles rules, and a puzzle mode. The only Bevy image here is a test render; a fresh capture of the game's own screens came back blank."
+    text: "Five shared libraries hold the physics, types, rules, AI and a shot lab, with no Bevy code in them; a check fails the build if Bevy, the game or a tooling crate enters their dependency tree. Their gate, run on 2026-12-21 at commit a4ac2bc7, passed 661 tests, with 4 ignored. The Bevy game on top has player against player, player against AI and AI against AI, three AI difficulty tiers, four-player and mixed doubles rules, and a puzzle mode. Both Bevy images here are test renders; a fresh capture of the game's own screens came back blank."
     shape: "wide"
     figures:
       - src: "/img/projects/curling/aiming-hud-test.webp"
         alt: "Bevy test render from July 2026: the house from overhead with a test-built aiming panel showing shot types Guard, Draw, Takeout and Peel, weight Top 8-foot and 3.5s split, curl IN-TURN and rotation 2.5 turns"
         caption: "Bevy game visual-regression baseline aiming_hud_standard, a test render committed in July 2026: the house from overhead with an aiming panel (shot types Guard, Draw, Takeout, Peel; a weight bar reading “Top 8-foot” and “3.5s split”; curl “IN-TURN”; rotation “2.5 turns”). The test rebuilds the panel from the game's theme colours; it is not the game's live HUD. The empty box between “Top 8-foot” and “3.5s split” is a missing glyph."
+      - src: "/img/projects/curling/scoring-layout-test.webp"
+        caption: "Bevy game visual-regression test scene scoring_layout, rendered 2026-12-21 at curling commit a4ac2bc7: seven stones placed around the tee, seen from overhead. A test render: the test places the stones by hand, with no physics, no UI and no game camera. It asks for red and yellow stones, but every stone renders red, because the test loads the same stone model for both teams."
   # The Unreal game's title is withheld until the owner clears it; it goes at the
-  # start of this group's text, with the held Unreal frames.
+  # start of this group's text.
   - title: "Unreal Engine front end"
     text: "The Unreal Engine 5.8 curling game, in development with an artist, does not reimplement the physics. It links the Rust libraries as a static library through a C interface (ABI version 13, 66 exported functions) pinned to one commit, with prebuilt libraries for Mac, iOS, Android and Windows. A gate suite checks that the packaged game runs the real library: determinism, the ABI, arm64 against x86_64 bit-exactness, linked symbols and packaged parity. A grader compares the game's physics against the real shot rows. Windows shipping and Android builds are untested, and there is no release."
+    credit:
+      text: "Curling stone model by"
+      name: "Jef (@Fry-Dilly)"
+      url: "https://github.com/Fry-Dilly"
+      after: "The credit covers the stone in these Unreal frames and in the Bevy test scene above."
+    shape: "wide"
+    figures:
+      - src: "/img/projects/curling/unreal-end-scored-cam5.webp"
+        caption: "Unreal Engine 5.8.4, AI against AI, seed 42, end 1 scored, camera 5 (an elevated view of the house): stones in and around the house, with a pale streak on the ice above the house. Captured 2026-12-21 at commit 350784c, running the editor binary in game mode. No score or HUD is drawn in this capture mode."
+      - src: "/img/projects/curling/unreal-end-scored-cam7.webp"
+        caption: "Unreal Engine 5.8.4, AI against AI, seed 42, end 1 scored, camera 7 (a low view across the house toward the arena stands): three stones near the button (two red handles, one yellow) and a fourth red-handled stone cut off in the lower-left foreground. Five stones are in play; this camera shows four. The stands and the light panel are simple generated geometry. Captured 2026-12-21 at commit 350784c from the editor binary in game mode; no score or HUD is drawn."
+      - src: "/img/projects/curling/unreal-shot-rest-3-cam7.webp"
+        caption: "Unreal Engine 5.8.4, AI against AI, seed 42, end 1, after shot 3 came to rest, camera 7: one yellow-handled stone on the four-foot ring, in front of the button. Three stones are in play; this camera frames one. Captured 2026-12-21 at commit 350784c from the editor binary in game mode; no score or HUD is drawn."
 ---
 
 The aim is a curling game whose stone physics are fitted to real draws and whose computer opponent draws on real shots. The record of how stones really behave is in the PDF results books that World Curling and the Olympics publish: every shot of a game is drawn as a small diagram of the house with the stones at rest, beside the thrower, the shot type, the rotation and a score.
