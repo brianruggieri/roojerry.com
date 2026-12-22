@@ -15,7 +15,7 @@
 	<span class="exp-tile__media">
 		<picture>
 			<source srcset="{{ $webp }}" type="image/webp">
-			<img class="exp-tile__poster" src="{{ $poster }}" alt="{{ $title }} preview" width="640" height="400" loading="lazy">
+			<img class="exp-tile__poster" src="{{ $poster }}" alt="{{ $p.Params.posterAlt | default (printf "%s preview" $title) }}" width="640" height="400" loading="lazy">
 		</picture>
 	</span>
 	<span class="exp-tile__cap"><b>{{ $title }}</b><span>{{ $blurb }}</span></span>
