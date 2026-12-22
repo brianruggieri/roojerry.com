@@ -96,11 +96,11 @@
       <div class="img-compare__frame">
         <picture class="img-compare__img">
           {{ if ne $afterWebp .after }}<source srcset="{{ $afterWebp }}" type="image/webp">{{ end }}
-          <img src="{{ .after }}" alt="{{ $.Title }}, {{ $afterLabel }}" loading="eager" />
+          <img src="{{ .after }}" alt="{{ .afterAlt | default (printf "%s, %s" $.Title $afterLabel) }}" loading="eager" />
         </picture>
         <picture class="img-compare__img img-compare__img--top">
           {{ if ne $beforeWebp .before }}<source srcset="{{ $beforeWebp }}" type="image/webp">{{ end }}
-          <img src="{{ .before }}" alt="{{ $.Title }}, {{ $beforeLabel }}" loading="eager" />
+          <img src="{{ .before }}" alt="{{ .beforeAlt | default (printf "%s, %s" $.Title $beforeLabel) }}" loading="eager" />
         </picture>
         <span class="img-compare__tag img-compare__tag--left" aria-hidden="true">{{ $beforeLabel }}</span>
         <span class="img-compare__tag img-compare__tag--right" aria-hidden="true">{{ $afterLabel }}</span>
@@ -126,6 +126,52 @@
     {{/* ── Intro body copy ── */}}
     {{ with .Content }}
     <div class="project-detail__intro">{{ . }}</div>
+    {{ end }}
+
+    {{/* ── Figure groups: a short heading and paragraph per group, then its images at
+         their own aspect ratio with a full, readable caption under each. Built for
+         literal captions that would not fit the gallery's short italic line, and for
+         portrait phone screens that the 16:10 grid crops. A group with no figures
+         renders its text alone, so a page can keep a group in place before its images
+         exist. shape: phone (narrow portrait columns) or wide (default). */}}
+    {{ with .Params.figures }}
+    <h3 class="project-section-heading">{{ $.Params.figuresHeading | default "Screenshots" }}</h3>
+    <div class="fig-groups">
+      {{ range . }}
+      {{ $shape := .shape | default "wide" }}
+      <section class="fig-group"{{ with .title }} aria-label="{{ . }}"{{ end }}>
+        {{ with .title }}<h4 class="fig-group__title">{{ . }}</h4>{{ end }}
+        {{ with .text }}<p class="fig-group__text">{{ . }}</p>{{ end }}
+        {{/* Optional credit line: text, a linked name, and an optional sentence after it. */}}
+        {{ with .credit }}
+        <p class="fig-group__credit">{{ .text }} <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ with .after }}. {{ . }}{{ end }}</p>
+        {{ end }}
+        {{ with .figures }}
+        <div class="fig-group__grid fig-group__grid--{{ $shape }}">
+          {{ range . }}
+          {{ $alt := .alt | default .caption }}
+          {{ $cfg := imageConfig (printf "static%s" .src) }}
+          <figure class="fig-item">
+            <button type="button" class="gallery-item__zoom fig-item__zoom" data-full="{{ .src }}"
+                    aria-label="Expand screenshot: {{ $alt }}">
+              <img src="{{ .src }}" alt="{{ $alt }}" width="{{ $cfg.Width }}" height="{{ $cfg.Height }}" loading="lazy" decoding="async" />
+            </button>
+            {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+          </figure>
+          {{ end }}
+        </div>
+        {{ end }}
+      </section>
+      {{ end }}
+    </div>
+    {{ if not (and $.Params.screenshots $.Params.screenshotsGrid) }}
+    <dialog class="shot-lightbox" aria-label="Expanded screenshot">
+      <img alt="" />
+      <button type="button" class="shot-lightbox__close" aria-label="Close">
+        {{ partial "icon.html" (dict "icon" "fas fa-times") }}
+      </button>
+    </dialog>
+    {{ end }}
     {{ end }}
 
     {{/* ── What it does ── */}}

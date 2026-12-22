@@ -1262,3 +1262,82 @@
     max-height: 560px;
     object-fit: contain;
 }
+
+/* ── Figure groups: images at their own aspect ratio with a full caption ── */
+.fig-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+    margin-bottom: 2.5rem;
+}
+.fig-group__title {
+    font-size: 1.05rem;
+    margin: 0 0 0.4rem;
+    text-transform: none;
+    letter-spacing: 0;
+}
+.fig-group__text {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--muted);
+    margin: 0 0 1.1rem;
+    max-width: 65ch;
+}
+.fig-group__credit {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    margin: -0.4rem 0 1.1rem;
+    max-width: 65ch;
+}
+.fig-group__credit a {
+    margin: 0; /* a site-wide mobile rule adds 4px each side, which spaces the link off its punctuation */
+    color: var(--brand);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.fig-group__grid {
+    display: grid;
+    gap: 1.75rem 1.25rem;
+    align-items: start;
+}
+/* Phone screens: equal columns wide enough to read the screen, three-up on a desktop */
+.fig-group__grid--phone {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+/* Landscape frames: two-up when there is room; a lone frame stays a readable size */
+.fig-group__grid--wide {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+.fig-group__grid--wide:has(> .fig-item:only-child) {
+    max-width: 640px;
+}
+.fig-item {
+    margin: 0;
+    min-width: 0;
+}
+.fig-item__zoom {
+    line-height: 0;
+}
+.fig-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid var(--bg-deep);
+    box-shadow: 0 4px 18px rgb(0 0 0 / 0.08);
+}
+.fig-item figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    max-width: 60ch;
+}
+@media (max-width: 767px) {
+    .fig-group__grid--phone { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.9rem; }
+    .fig-item figcaption { font-size: 0.78rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .fig-item__zoom, .fig-item__zoom:hover { transition: none; transform: none; }
+}
